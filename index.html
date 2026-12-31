@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Jackson Kitts</title>
+<script>document.documentElement.classList.add('js')</script>
 <meta name="description" content="Duke sophomore studying economics and public policy. See my quant research, Chronicle reporting, policy work and resume.">
 <meta property="og:title" content="Jackson Kitts">
 <meta property="og:description" content="Duke sophomore studying economics and public policy. See my quant research, Chronicle reporting, policy work and resume.">
@@ -66,6 +67,32 @@ footer{padding-block:24px;color:var(--soft);font-size:14px}
 .grid{gap:28px 20px}nav{gap:0 22px}}
 @media(max-width:600px){.lead .fig text{font-size:19px}.fig text{font-size:14.5px}#resume .two{grid-template-columns:minmax(0,1fr);gap:14px}.grid,.two{grid-template-columns:minmax(0,1fr)}.tab{display:none}nav{gap:0 16px}nav a{font-size:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Motion: everything below is extra. With no JavaScript or with reduced motion, the page simply shows in full */
+.btn{gap:10px;transition:background .2s,transform .2s}.btn::after{content:"\2192" / "";transition:transform .25s}.btn:hover::after{transform:translateX(5px)}.btn:active{transform:scale(.97)}
+.tab{transition:padding .2s,background .2s}.tab:hover{padding-right:18px;background:#f0f6b4}
+.more,.src,.links a{text-decoration-thickness:1px;transition:text-decoration-thickness .2s,text-underline-offset .2s,color .2s}.more:hover,.links a:hover{text-decoration-thickness:2px;text-underline-offset:7px}
+nav a{transition:color .2s}nav a.on{color:var(--ink);text-decoration:underline;text-decoration-color:var(--lime);text-decoration-thickness:2px;text-underline-offset:7px}
+.trend{position:absolute;right:0;bottom:0;width:78%;height:88%;pointer-events:none;-webkit-mask:linear-gradient(90deg,transparent 12%,#000 45%);mask:linear-gradient(90deg,transparent 12%,#000 45%)}
+.trend path{fill:none;stroke:var(--lime);stroke-width:2;stroke-linejoin:round;opacity:.5;vector-effect:non-scaling-stroke}
+.read{min-height:46px;margin-top:10px;color:var(--soft);font-size:14px;line-height:1.6;font-variant-numeric:tabular-nums}.read b{color:var(--ink);font-weight:500}.read .k{color:var(--lime);font-weight:500}
+.chart{touch-action:pan-y;cursor:crosshair}
+@media(min-width:801px){header{position:sticky;top:0;z-index:4;background:var(--bg);border-bottom:1px solid transparent;transition:border-color .3s}header.down{border-color:var(--line)}html{scroll-padding-top:72px}}
+@media(max-width:800px){.trend{width:100%;height:58%;-webkit-mask:none;mask:none}.pic{position:relative;right:auto;bottom:auto}}
+@media(max-width:600px){.read{min-height:68px}}
+@media screen and (prefers-reduced-motion:no-preference){
+.js .hero h1,.js .hero .in p,.js .hero .btn{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}.js .hero .in p{animation-delay:.1s}.js .hero .btn{animation-delay:.2s}
+.js .pic{animation:place .9s .15s cubic-bezier(.2,.8,.2,1) both;transform-origin:50% 100%}
+.js .trend{animation:draw 2.4s .7s cubic-bezier(.5,0,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}}
+@keyframes place{from{opacity:0;transform:translateY(60px) rotate(3deg)}}
+@keyframes draw{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .7s cubic-bezier(.2,.7,.2,1)}.js .rv.in-view{opacity:1;transform:none}
+.js .ln{clip-path:inset(-5px 100% -5px -5px);transition:clip-path 2s cubic-bezier(.5,0,.2,1)}.js .in-view .ln{clip-path:inset(-5px)}
+.js .ln.b{transition-delay:.15s}
+.js .bar{transform:scaleY(0);transform-box:fill-box;transform-origin:50% 100%;transition:transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:calc(.2s + var(--i)*.09s)}.js .bar.x{transform:scaleX(0);transform-origin:0 50%}.js .in-view .bar{transform:none}
+.js .late{opacity:0;transition:opacity .5s;transition-delay:var(--d,1.6s)}.js .in-view .late{opacity:1}
+}
 </style>
 </head>
 <body>
@@ -95,7 +122,7 @@ footer{padding-block:24px;color:var(--soft);font-size:14px}
 <li><div><b><a class="src" href="https://www.coursera.org/account/accomplishments/records/CQI7T5FV2M2T" target="_blank" rel="noopener">Financial Markets</a></b><span>Yale University, through Coursera</span></div><span>December 2026</span></li>
 </ul></div>
 <div class="two"><h3>Experience</h3><ul>
-<li><div><b><a class="src" href="https://verticalig.com/" target="_blank" rel="noopener">Vertical Investment Group</a></b><span>Deal Sourcing Intern, remote</span></div><span>December 2026 to now</span><p>Conduct buy-side outreach for a private investment firm targeting B2B e-commerce businesses with $3M+ in free cash flow. Contacted 250+ company owners through cold email.</p></li>
+<li><div><b>Vertical Investment Group</b><span>Deal Sourcing Intern, remote</span></div><span>December 2026 to now</span><p>Conduct buy-side outreach for a private investment firm targeting B2B e-commerce businesses with $3M+ in free cash flow. Contacted 250+ company owners through cold email.</p></li>
 <li><div><b>Attronica, through Extern</b><span>FP&amp;A and Private Company Valuation Extern, remote</span></div><span>December 2026</span><p>Valued a division of a family-owned IT firm using a discounted cash flow model and public comparables, with sensitivity analysis on key assumptions. Built a driver-based forecast of headcount, working capital and monthly cash flow, benchmarked eight financial ratios against industry peers and delivered a 4-page strategic recommendation.</p></li>
 <li><div><b><a class="src" href="https://www.dukechronicle.com/by/jackson-kitts" target="_blank" rel="noopener">The Chronicle</a></b><span>Multimedia Editor and Associate News Editor</span></div><span>August 2025 to now</span><p>Lead a 20-person multimedia department whose content has drawn 10M+ views. Published 40+ investigative articles and produced 100+ multimedia pieces.</p></li>
 <li><div><b>Blue Devil Network</b><span>Creative Video Intern</span></div><span>January 2026 to now</span><p>Produced 100+ digital assets for Duke Athletics venue displays and social channels during live games, reaching a base of 125K+ followers.</p></li>
@@ -119,6 +146,50 @@ footer{padding-block:24px;color:var(--soft);font-size:14px}
 <footer><div class="in">© <span id="yr">2026</span> Jackson Kitts</div></footer>
 <script>
 document.getElementById('yr').textContent=new Date().getFullYear();
+
+(function(){
+const $=(q,e=document)=>[...e.querySelectorAll(q)],still=matchMedia('(prefers-reduced-motion:reduce)').matches,NS='http://www.w3.org/2000/svg';
+const svgs=$('.fig svg'),lines=$('path[stroke-linejoin]',svgs[0]);
+
+// Line behind the opening photo: the same backtest line as the first chart
+const t=document.createElementNS(NS,'svg');t.setAttribute('class','trend');t.setAttribute('viewBox','0 18 554 220');t.setAttribute('preserveAspectRatio','none');t.setAttribute('aria-hidden','true');
+const tp=document.createElementNS(NS,'path');tp.setAttribute('d',lines[1].getAttribute('d'));t.append(tp);document.querySelector('.pic').before(t);
+
+// Charts: lines draw, bars grow, labels follow
+lines.forEach((p,i)=>p.classList.add('ln',i?'b':'a'));
+$('text:not([text-anchor=middle])',svgs[0]).slice(-3).forEach(e=>e.classList.add('late'));
+[svgs[1],svgs[2]].forEach((v,k)=>$('path[fill]',v).forEach((p,i)=>{p.classList.add('bar');if(k)p.classList.add('x');p.style.setProperty('--i',i);
+ const n=k?$('text',v)[i*2+1]:p.nextElementSibling;n.classList.add('late');n.style.setProperty('--d',(.7+i*.09)+'s')}));
+
+// Fade sections in once as they arrive
+const items=$('#about h2,#about .two>div,#projects h2,.grid article,#resume h2,#resume .two,#contact .in>div');
+items.forEach(e=>e.classList.add('rv'));
+if('IntersectionObserver' in window){const o=new IntersectionObserver(a=>a.forEach(e=>{if(e.isIntersecting||e.boundingClientRect.top<0){e.target.classList.add('in-view');o.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'});items.forEach(e=>o.observe(e))}
+else items.forEach(e=>e.classList.add('in-view'));
+document.addEventListener('focusin',e=>{const p=e.target.closest('.rv');if(p)p.classList.add('in-view')});
+
+// Menu: mark the section on screen
+const head=document.querySelector('header'),links=$('nav a'),marks=links.map(a=>document.querySelector(a.hash));
+let busy=0;const scroll=()=>{busy=0;head.classList.toggle('down',scrollY>8);let n=0;marks.forEach((m,i)=>{if(i&&m.getBoundingClientRect().top<innerHeight*.4)n=i});links.forEach((a,i)=>{a.classList.toggle('on',i===n);i===n?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')})};
+addEventListener('scroll',()=>{if(!busy)busy=requestAnimationFrame(scroll)},{passive:true});scroll();
+
+// Photo and line drift slightly with the mouse
+if(!still&&matchMedia('(hover:hover) and (min-width:801px)').matches){const h=document.querySelector('.hero'),p=document.querySelector('.pic');p.style.transition=t.style.transition='translate .5s ease-out';
+ h.addEventListener('pointermove',e=>{const x=e.clientX/innerWidth-.5;p.style.translate=x*-14+'px';t.style.translate=x*18+'px'});h.addEventListener('pointerleave',()=>{p.style.translate=t.style.translate='0px'})}
+
+// First chart: move across it to read the values
+const v=svgs[0],pts=lines.map(p=>{const n=p.getAttribute('d').slice(1).split(' ').map(Number),o=[];for(let i=0;i<n.length;i+=2)o.push([n[i],n[i+1]]);return o});
+const out=document.createElement('div');out.className='read';const rest='Move across the chart to see the values.';out.textContent=rest;v.after(out);v.classList.add('chart');
+const mk=(n,a)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);e.style.display='none';v.append(e);return e};
+const rule=mk('path',{stroke:'#a9b4ae','stroke-dasharray':'3 4'}),dots=['#8d9a94','#dfe88a'].map(f=>mk('circle',{r:4.5,fill:f,stroke:'#101413','stroke-width':2}));
+const money=y=>'about $'+(Math.round((10000+(231.7-y)*137.82)/100)*100).toLocaleString('en-US');
+const show=e=>{const b=v.getBoundingClientRect(),x=(e.clientX-b.left)/b.width*560,i=pts[0].reduce((m,p,j)=>Math.abs(p[0]-x)<Math.abs(pts[0][m][0]-x)?j:m,0),a=pts[0][i],c=pts[1][i];
+ rule.setAttribute('d','M'+a[0]+' 14V268');[a,c].forEach((q,k)=>{dots[k].setAttribute('cx',q[0]);dots[k].setAttribute('cy',q[1]);dots[k].style.display=''});rule.style.display='';
+ const d=new Date(Date.UTC(2019,0,2)+a[0]/139.2*731*864e5).toLocaleDateString('en-US',{month:'long',year:'numeric',timeZone:'UTC'});
+ out.innerHTML='<b>'+d+'</b><br><span class="k">My strategy '+money(c[1])+'</span>, S&amp;P 500 fund '+money(a[1])};
+const hide=()=>{[rule,...dots].forEach(e=>e.style.display='none');out.textContent=rest};
+v.addEventListener('pointermove',show);v.addEventListener('pointerdown',show);v.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')hide()});
+})();
 </script>
 </body>
 </html>
